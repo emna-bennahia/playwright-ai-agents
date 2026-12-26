@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo Bookshop</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header><h1>Demo Bookshop</h1></header>
+    <main>
+      <p id="error" role="alert" hidden></p>
+
+      <section id="login" aria-labelledby="login-title" hidden>
+        <h2 id="login-title">Sign in</h2>
+        <form id="login-form">
+          <label>Email <input name="email" type="email" autocomplete="username" required /></label>
+          <label>Password <input name="password" type="password" autocomplete="current-password" required /></label>
+          <button>Sign in</button>
+        </form>
+      </section>
+
+      <div id="shop" hidden>
+        <section aria-labelledby="catalog-title">
+          <h2 id="catalog-title">Catalog</h2>
+          <label>Search books <input id="search" type="search" /></label>
+          <ul id="books" aria-label="Books"></ul>
+          <p id="no-result" hidden>No books found</p>
+        </section>
+
+        <section aria-labelledby="cart-title">
+          <h2 id="cart-title">Cart</h2>
+          <p id="cart-empty">Your cart is empty</p>
+          <ul id="cart" aria-label="Cart items"></ul>
+          <dl>
+            <div><dt>Subtotal</dt><dd data-testid="subtotal"></dd></div>
+            <div><dt>Shipping</dt><dd data-testid="shipping"></dd></div>
+            <div><dt>Total</dt><dd data-testid="total"></dd></div>
+          </dl>
+          <form id="checkout">
+            <label>Full name <input name="name" autocomplete="name" required /></label>
+            <label>Address <input name="address" autocomplete="street-address" required /></label>
+            <button>Place order</button>
+          </form>
+          <p id="confirmation" role="status"></p>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
