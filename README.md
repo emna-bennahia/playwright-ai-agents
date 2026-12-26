@@ -1,6 +1,6 @@
 # Playwright + AI agents
 
-[![Tests](https://github.com/emnabn/playwright-ai-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/emnabn/playwright-ai-agents/actions/workflows/tests.yml)
+[![Tests](https://github.com/emna-bennahia/playwright-ai-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/emna-bennahia/playwright-ai-agents/actions/workflows/tests.yml)
 
 A Playwright and TypeScript test framework where AI agents help plan, write and repair tests, and a person reviews the result.
 
